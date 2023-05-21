@@ -1,7 +1,7 @@
 # MENTOR
 Kiran Hubli
-| Sl no.| Name | SRN | 
-|-------|------|-----| 
+| SI no.| Name | SRN |phone|
+|-------|------|-----|-----|
 | 1. | PRATHMESH KITTUR | 02FE22BCS070 |
 | 2. | SANKALP KULKARNI | 02FE22BEC083 |
 | 4. | RAMKRISHNA LOKARE |02FE22BEC066 |
