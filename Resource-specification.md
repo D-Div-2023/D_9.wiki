@@ -18,4 +18,4 @@ Total current=0.6+0.03=0.63A
     Power calculation of stepper motor = 2*3.14*N/60
                                    = 10.466 Watt
 
-### Hence, we have decided to use 5V 1A Adapter for Arduino and Touch sensor
+### Hence, we have decided to use 5V 1A Adapter for Arduino Nano and Touch sensor
