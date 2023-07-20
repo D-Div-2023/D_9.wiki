@@ -14,8 +14,9 @@ Total current=0.6+0.03=0.63A
 
     =3.15W
 
-### Power calculation of stepper motor 
-    Power calculation of stepper motor = 2*3.14*N/60
-                                   = 10.466 Watt
-
+### Power calculation of Servo motor 
+    Number of servo motors required = 1
+    Operating Voltage = 5 V
+    Current = 650mA
+    
 ### Hence, we have decided to use 5V 1A Adapter for Arduino Nano and Touch sensor
